@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">UniCard</string>
+    <string name="student_name">SEBBI SALAMA</string>
+    <string name="programme">Bachelor in Computer Science</string>
+    <string name="reg_number">24/2/306/W/036</string>
+    <string name="issue_date">15/03/2026</string>
+    <string name="expiry_date">15/03/2029</string>
+</resources>
