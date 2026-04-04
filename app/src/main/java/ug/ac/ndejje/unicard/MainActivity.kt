@@ -185,7 +185,7 @@ fun UniversityIdCard() {
                 )
                 Row {
                     Text(
-                        text = "Programme: ",
+                        text = stringResource(R.string.programme_label),
                         style = MaterialTheme.typography.labelMedium,
                         color = Color.Black
                     )
@@ -198,7 +198,7 @@ fun UniversityIdCard() {
                 }
                 Row {
                     Text(
-                        text = "Registration Number: ",
+                        text = stringResource(R.string.registration_number_label),
                         style = MaterialTheme.typography.labelMedium,
                         color = Color.Black
                     )

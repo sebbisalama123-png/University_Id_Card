@@ -5,4 +5,6 @@
     <string name="reg_number">24/2/306/W/036</string>
     <string name="issue_date">15/03/2026</string>
     <string name="expiry_date">15/03/2029</string>
+    <string name="programme_label">"Programme: "</string>
+    <string name="registration_number_label">"Registration Number: "</string>
 </resources>
