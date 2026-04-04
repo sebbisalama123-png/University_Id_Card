@@ -7,4 +7,6 @@
     <string name="expiry_date">15/03/2029</string>
     <string name="programme_label">"Programme: "</string>
     <string name="registration_number_label">"Registration Number: "</string>
+    <string name="date_of_issue_label">"Date of Issue: "</string>
+    <string name="expiry_date_label">"Expiry Date: "</string>
 </resources>

@@ -215,7 +215,7 @@ fun UniversityIdCard() {
                 Row() {
                     Row {
                         Text(
-                            text = "Date of Issue: ",
+                            text = stringResource(R.string.date_of_issue_label),
                             style = MaterialTheme.typography.labelMedium,
                             color = Color.Black
                         )
@@ -229,7 +229,7 @@ fun UniversityIdCard() {
                     Spacer(modifier = Modifier.width(32.dp))
                     Row {
                         Text(
-                            text = "Expiry Date: ",
+                            text = stringResource(R.string.expiry_date_label),
                             style = MaterialTheme.typography.labelMedium,
                             color = Color.Black
                         )
